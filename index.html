@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florería Anturios | Ramos, canastas y arreglos florales en Durango</title>
+<meta name="description" content="Florería en Negrete 304, centro de Durango. Ramos, canastas, floreros y flores para bodas y eventos. Pedidos por WhatsApp al 618 217 7430.">
+<meta name="theme-color" content="#a7b25a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Florería Anturios, Durango">
+<meta property="og:description" content="Ramos, canastas y arreglos florales. Escribe tu tarjeta y pide por WhatsApp.">
+<meta property="og:image" content="assets/compartir.jpg">
+<link rel="icon" href="assets/icono.png">
+<link rel="preload" href="assets/parkinsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/ramo-900.webp" media="(max-width:820px)">
+<link rel="preload" as="image" href="assets/ramo.webp" media="(min-width:821px)">
+<style>
+@font-face{font-family:Parkinsans;src:url(assets/parkinsans.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:Mynerve;src:url(assets/mynerve.woff2) format("woff2");font-display:swap}
+:root{
+  --pared:#a7b25a;--hoja:#212b16;--hoja2:#2e3b20;--puerta:#f1f3ee;--rosa:#8f1a2b;--antu:#b01f33;--oro:#e2a332;--papel:#fffefb;
+  --lado:clamp(1.15rem,4.5vw,4.5rem);--aire:clamp(4.5rem,10vw,9rem);
+  --sale:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;scrollbar-color:var(--hoja2) var(--pared)}
+body{font:400 1.0625rem/1.6 Parkinsans,"Trebuchet MS",sans-serif;color:var(--hoja);background:var(--puerta);overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:.09em}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+::selection{background:var(--antu);color:#fff}
+:focus-visible{outline:3px solid var(--antu);outline-offset:3px;border-radius:6px}
+.oscuro :focus-visible,.rojo :focus-visible{outline-color:#fff}
+h1,h2{font-weight:700;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5.4vw,4.6rem)}
+p{text-wrap:pretty}
+.salta{position:absolute;left:-999px;top:0;background:var(--hoja);color:#fff;padding:.8rem 1.2rem;z-index:50}
+.salta:focus{left:0}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.8rem 1.55rem;border:0;border-radius:999px;background:var(--antu);color:#fff;font-weight:600;font-size:1.06rem;line-height:1.2;text-decoration:none;transition:transform .16s var(--sale),background-color .2s ease}
+.boton svg{width:1.35em;height:1.35em;flex:none}
+.boton.tinta{background:var(--hoja)}
+.boton.claro{background:var(--papel);color:var(--hoja)}
+.boton:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.boton:hover{background:#8f1526}.boton.tinta:hover{background:#3a4a29}.boton.claro:hover{background:#e6eccb}}
+
+/* cabecera */
+.cab{position:sticky;top:0;z-index:20;background:var(--pared);display:flex;align-items:center;gap:1.5rem;padding:.55rem var(--lado)}
+.cab .marca img{width:104px;height:auto}
+.cab nav{margin-left:auto;display:flex;gap:1.7rem}
+.cab nav a{text-decoration:none;font-weight:500;padding:.6rem 0}
+.cab .boton{min-height:46px;padding:.55rem 1.2rem;font-size:1rem}
+.menu{display:none;border:0;background:none;font-weight:600;min-height:46px;padding:.4rem .5rem}
+@media(hover:hover){.cab nav a:hover{text-decoration:underline}}
+
+/* portada: la mano que ofrece el ramo */
+.port{background:var(--pared);position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);min-height:min(calc(100svh - 82px),900px);padding-left:var(--lado)}
+.port source{display:none}
+.port .dice{align-self:center;padding:2rem 0 4rem;position:relative;z-index:1}
+.port h1{font-size:clamp(3rem,7.1vw,6rem);line-height:.96;letter-spacing:-.04em}
+.port p{font-size:clamp(1.1rem,1.5vw,1.35rem);max-width:30ch;margin:1.6rem 0 2rem;line-height:1.5}
+.acc{display:flex;flex-wrap:wrap;gap:.8rem}
+.port .ramo{align-self:end;justify-self:end;width:min(109%,900px);max-width:none;margin:0 -1.5vw 0 -9%;animation:ofrece 1.25s var(--sale) both;transform-origin:45% 100%}
+@keyframes ofrece{from{transform:translateY(34%) rotate(7deg)}to{transform:none}}
+
+/* ramos: repisa que se recorre */
+.repisa{padding:var(--aire) 0 calc(var(--aire)*.8)}
+.repisa .tit{display:flex;align-items:end;justify-content:space-between;gap:2rem;padding:0 var(--lado);margin-bottom:2.4rem}
+.repisa .tit p{margin-top:1rem;max-width:46ch}
+.flechas{display:flex;gap:.6rem;flex:none}
+.flechas button{width:54px;height:54px;border-radius:50%;border:2px solid var(--hoja);background:none;display:grid;place-items:center;transition:background-color .2s ease,color .2s ease,transform .16s var(--sale),opacity .2s ease}
+.flechas button:active{transform:scale(.95)}
+.flechas button:disabled{opacity:.3;cursor:default}
+.flechas svg{width:22px;height:22px}
+@media(hover:hover){.flechas button:not(:disabled):hover{background:var(--hoja);color:#fff}}
+.fila{display:flex;align-items:end;gap:clamp(1rem,2vw,1.8rem);overflow-x:auto;padding:0 var(--lado) 1.4rem;scroll-snap-type:x proximity;scroll-padding-left:var(--lado);scrollbar-width:thin;list-style:none}
+.fila li{flex:none;scroll-snap-align:start;width:clamp(230px,25vw,370px)}
+.fila li.g{width:clamp(270px,33vw,500px)}
+.fila img{width:100%;border-radius:10px}
+.fila p{margin-top:.8rem;font-weight:500;line-height:1.35}
+.pide{display:inline-block;padding:.45rem 0;color:var(--antu);font-weight:600}
+
+/* rosas */
+.rojo{background:var(--rosa);color:#fff}
+.rosas{display:grid;grid-template-columns:repeat(12,1fr);gap:0 1.5rem;padding:var(--aire) var(--lado)}
+.rosas .cine{grid-column:1/6;grid-row:1/3}
+.cine{position:relative}
+.cine video{width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover;background:#000}
+.pausa{position:absolute;right:.8rem;bottom:.8rem;min-height:44px;padding:.4rem 1.1rem;border:0;border-radius:999px;background:rgba(20,26,14,.82);color:#fff;font-weight:600;font-size:.95rem}
+.rosas .txt{grid-column:6/13;padding-left:clamp(0rem,2vw,2rem)}
+.rosas h2{font-size:clamp(2.6rem,7.4vw,6rem)}
+.rosas .txt p{max-width:42ch;margin:1.4rem 0 1.8rem;font-size:1.15rem}
+.rosas .par{grid-column:6/13;display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem;align-items:end;margin-top:3rem;padding-left:clamp(0rem,2vw,2rem)}
+.rosas .par img{border-radius:10px;width:100%}
+
+/* canastas */
+.oscuro{background:var(--hoja);color:#eef1e2}
+.canastas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.canastas .foto{position:relative;aspect-ratio:4/5;max-height:900px;width:100%;overflow:hidden}
+.canastas .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .28s ease}
+.canastas .foto img.on{opacity:1}
+.canastas .lado{padding:clamp(3rem,6vw,5.5rem) var(--lado);display:flex;flex-direction:column;justify-content:center}
+.canastas .lado>p{margin:1.2rem 0 1.8rem;max-width:40ch}
+.lista{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:2rem}
+.lista button{border:0;background:none;text-align:left;padding:.65rem 0;font-size:clamp(1.25rem,2.1vw,1.75rem);font-weight:600;line-height:1.25;color:#a9b58d;transition:color .2s ease}
+.lista button[aria-pressed=true]{color:#fff;text-decoration:underline;text-decoration-color:var(--oro);text-decoration-thickness:3px;text-underline-offset:.3em}
+@media(hover:hover){.lista button:hover{color:#fff}}
+
+/* cita sobre foto */
+.cerca{position:relative;min-height:min(88vh,820px);display:grid;align-items:end;background:var(--hoja)}
+.cerca>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cerca blockquote{position:relative;background:var(--papel);margin:0 0 0 var(--lado);padding:clamp(1.6rem,3vw,2.6rem);max-width:min(620px,calc(100% - 2*var(--lado)));font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.28;font-weight:600;letter-spacing:-.015em;border-radius:12px 12px 0 0}
+.cerca footer{font-size:1rem;font-weight:400;letter-spacing:0;margin-top:1rem}
+
+/* tarjeta */
+.tarj{background:var(--pared);padding:var(--aire) var(--lado);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.tarj .intro{margin:1.1rem 0 1.8rem;max-width:44ch;font-size:1.12rem}
+fieldset{border:0;padding:0;min-width:0;margin-bottom:1.5rem}
+legend,.campo label{font-weight:600;padding:0;margin-bottom:.55rem;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips button{min-height:46px;padding:.5rem 1.05rem;border-radius:999px;border:2px solid var(--hoja);background:none;font-weight:500;transition:background-color .18s ease,color .18s ease,transform .16s var(--sale)}
+.chips button:active,.minis button:active{transform:scale(.97)}
+.chips button[aria-pressed=true]{background:var(--hoja);color:#fff}
+.minis{display:grid;grid-template-columns:repeat(6,1fr);gap:.55rem}
+.minis button{padding:0;border:3px solid transparent;border-radius:12px;background:none;overflow:hidden;aspect-ratio:4/5;transition:border-color .18s ease,transform .16s var(--sale)}
+.minis button[aria-pressed=true]{border-color:var(--antu)}
+.minis img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.campo input,.campo textarea{width:100%;border:2px solid var(--hoja);border-radius:12px;background:var(--papel);padding:.75rem .95rem;font-size:1.06rem;caret-color:var(--antu)}
+.campo textarea{resize:vertical;min-height:104px;line-height:1.45}
+.campo ::placeholder{color:#5d6650;opacity:1}
+.cuenta{font-size:.95rem;text-align:right;margin-top:.25rem;font-variant-numeric:tabular-nums}
+.tarj .manda{margin-top:1.3rem}
+.nota{font-size:.98rem;margin-top:.9rem;max-width:46ch}
+.vista{position:relative;padding-bottom:4.5rem}
+.vista .flor{width:100%;aspect-ratio:4/5;max-height:760px;object-fit:cover;border-radius:12px}
+.papel{position:absolute;right:-1rem;bottom:0;width:min(400px,84%);min-height:250px;background:var(--papel);border-radius:5px;padding:1.4rem 1.6rem 1.5rem;transform:rotate(-3deg);box-shadow:0 18px 34px -12px rgba(25,32,14,.5);display:flex;flex-direction:column}
+.papel img{width:84px;margin:0 auto .7rem}
+.tinta-mano{font-family:Mynerve,"Segoe Print",cursive;font-size:1.32rem;line-height:1.38;color:#23304f;flex:1;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.tinta-mano.largo{font-size:1.12rem}
+.tinta-mano .m{flex:1;margin:.45rem 0;white-space:pre-line}
+.tinta-mano .d{text-align:right}
+.tinta-mano.escribe{animation:escribe .75s cubic-bezier(.6,0,.3,1)}
+@keyframes escribe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+/* floreros */
+.flor-s{padding:var(--aire) var(--lado)}
+.flor-s h2{max-width:13ch}
+.flor-s .intro{max-width:46ch;margin-top:1rem}
+.mesa{display:grid;grid-template-columns:1fr 1fr 1.15fr 1fr;gap:clamp(.8rem,1.8vw,1.6rem);align-items:end;margin-top:-4rem}
+.mesa figure:nth-child(1){margin-top:9rem}
+.mesa img{width:100%;border-radius:10px}
+.mesa figcaption,.even figcaption,.glob figcaption{margin-top:.7rem;font-weight:500;line-height:1.35}
+.flor-s .cine video{aspect-ratio:9/16}
+
+/* novias */
+.novia{background:#dfe4da;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}
+.novia>img{width:100%;height:100%;align-self:stretch;object-fit:cover}
+.novia div{padding:clamp(2.5rem,6vw,5.5rem) var(--lado)}
+.novia p{margin:1.2rem 0 1.8rem;max-width:40ch}
+.novia div img{width:min(300px,62%);border-radius:10px;margin-top:2.6rem}
+
+/* eventos */
+.even{padding:var(--aire) var(--lado)}
+.even .r{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:auto auto;gap:1.2rem}
+.even .r figure:first-child{grid-row:1/3}
+.even .r figure:first-child img{height:100%;object-fit:cover}
+.even .r figure:first-child{display:flex;flex-direction:column}
+.even .r figure:first-child img{flex:1;min-height:0}
+.even img{width:100%;border-radius:10px}
+.even .cab2{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:end;margin-bottom:2.6rem}
+
+/* globos */
+.glob{background:var(--oro);padding:var(--aire) var(--lado);display:grid;grid-template-columns:1fr 1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.glob img{border-radius:10px;width:100%}
+.glob p{margin:1.1rem 0 1.7rem;max-width:36ch}
+
+/* opiniones */
+.opin{padding:var(--aire) var(--lado);background:var(--puerta)}
+.opin .gran{font-size:clamp(1.7rem,3.9vw,3.3rem);font-weight:600;letter-spacing:-.025em;line-height:1.16;max-width:25ch;text-wrap:balance}
+.opin blockquote{margin:0}
+.opin cite{font-style:normal;display:block;margin-top:.9rem;font-weight:500}
+.opin .dos{display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(2rem,6vw,6rem);margin:3.2rem 0 0 auto;max-width:900px}
+.opin .dos p{font-size:1.2rem;line-height:1.45}
+.opin .dato{margin-top:3rem}
+
+/* visita */
+.visita{background:var(--pared);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.visita>img{width:100%;height:100%;object-fit:cover;max-height:1000px}
+.visita>div{padding:clamp(3rem,7vw,6.5rem) var(--lado)}
+.visita .dir{font-size:clamp(1.25rem,2vw,1.6rem);font-weight:600;line-height:1.35;margin:1.4rem 0 1.6rem}
+.abre{font-weight:600;margin-bottom:.6rem;display:flex;align-items:center;gap:.6rem}
+.abre i{width:.75rem;height:.75rem;border-radius:50%;background:var(--hoja)}
+.abre.no i{background:none;border:2px solid var(--hoja)}
+table{border-collapse:collapse;margin-bottom:.8rem}
+td{padding:.4rem 2.2rem .4rem 0;font-variant-numeric:tabular-nums}
+tr.hoy td{font-weight:700}
+.tel{margin:1.6rem 0 0;list-style:none;padding:0}
+.tel li{padding:.2rem 0}
+.tel a{display:inline-block;padding:.35rem 0;font-weight:600}
+.pie{background:var(--hoja);color:#dfe5cd;padding:2.6rem var(--lado);display:flex;flex-wrap:wrap;gap:1.4rem 2.6rem;align-items:center}
+.pie img{width:120px}
+.pie p{margin-left:auto}
+.pie a{padding:.5rem 0}
+
+@media(max-width:1000px){
+  .cab nav{gap:1.1rem}
+  .rosas .txt,.rosas .par{padding-left:0}
+}
+@media(max-width:820px){
+  html{scroll-padding-top:76px}
+  .cab{gap:.6rem;flex-wrap:wrap}
+  .cab .marca{margin-right:auto}
+  .cab .marca img{width:84px}
+  .menu{display:block;order:2}
+  .cab .boton{order:3;padding:.5rem 1.05rem}
+  .cab nav{display:none;order:4;width:100%;flex-direction:column;gap:0;padding-bottom:.6rem}
+  .cab nav.on{display:flex}
+  .cab nav a{font-size:1.25rem;padding:.7rem 0}
+  .port{grid-template-columns:1fr;padding:0;min-height:0}
+  .port .dice{padding:1.6rem var(--lado) 0}
+  .port h1{font-size:clamp(3rem,15vw,5rem)}
+  .port p{margin:1.1rem 0 1.4rem}
+  .port .ramo{width:min(112%,760px);max-width:none;margin:-.5rem -8% 0 0;justify-self:center}
+  .repisa .tit{display:block}.flechas{display:none}
+  .fila li{width:66vw}.fila li.g{width:78vw}
+  .rosas{display:flex;flex-direction:column}
+  .rosas .txt{order:-1;margin-bottom:2rem}
+  .rosas .par{margin-top:1.2rem;gap:1rem}
+  .canastas,.tarj,.novia,.glob,.visita{grid-template-columns:minmax(0,1fr)}
+  .cerca{min-height:min(78svh,640px)}
+  .canastas .foto,.novia>img,.visita>img{max-height:620px}.glob .txt{grid-column:1/-1}
+  .tarj{display:flex;flex-direction:column;align-items:stretch;gap:0}.tarj>div:first-child{display:contents}.tarj .vista{order:1;margin-bottom:1.8rem}.tarj .intro~*{order:2}.tarj .manda{align-self:flex-start}.vista .flor{aspect-ratio:1}
+  .rosas .cine video{aspect-ratio:4/5}
+  .minis{grid-template-columns:repeat(6,1fr);gap:.35rem}
+  .campos{gap:.7rem}
+  .papel{right:-.3rem}
+  .mesa{grid-template-columns:1fr 1fr;margin-top:2.2rem}
+  .mesa figure:nth-child(1){margin-top:0}
+  .even .cab2{grid-template-columns:1fr;gap:1rem}
+  .even .r{grid-template-columns:1fr 1fr}
+  .even .r figure:first-child{grid-row:auto;grid-column:1/3}
+  .glob .txt{order:-1}
+  .opin .dos{grid-template-columns:1fr}
+  .visita>div{order:-1}
+  .pie p{margin-left:0;width:100%}
+}
+@media(min-width:560px) and (max-width:820px){.glob{grid-template-columns:1fr 1fr}.vista{max-width:520px}.rosas .cine{max-width:480px}.fila li{width:40vw}.fila li.g{width:50vw}}
+@media(max-width:380px){.cab .boton svg{display:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .port .ramo,.tinta-mano.escribe{animation:none}
+  .boton,.chips button,.minis button,.flechas button{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="salta" href="#ramos">Ir al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3.080.8.820-3-.2-.310A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.22-.08-.39-.12-.55.13-.16.240-.63.790-.77.950-.14.17-.28.190-.53.060a6.700 6.700 0 0 1-3.330-2.910c-.25-.430.25-.4.720-1.340.08-.17.040-.310-.02-.430l-.75-1.810c-.2-.480-.4-.410-.55-.420h-.47a.9.9 0 0 0-.65.310c-.22.240-.86.840-.86 2.050s.88 2.380 1 2.540c.12.170 1.730 2.640 4.190 3.700 1.560.67 2.170.73 2.950.61.470-.07 1.460-.6 1.660-1.170.21-.58.210-1.070.15-1.170-.06-.11-.23-.17-.48-.29Z"/></symbol></svg>
+
+<header class="cab">
+  <a class="marca" href="#inicio" aria-label="Florería Anturios, inicio"><img src="assets/logo-oscuro.webp" width="663" height="543" alt="Florería Anturios"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal"><a href="#ramos">Ramos</a><a href="#canastas">Canastas</a><a href="#tarjeta">Tarjeta</a><a href="#eventos">Bodas y eventos</a><a href="#visita">Dónde estamos</a></nav>
+  <a class="boton tinta" data-wa="Hola, quiero pedir flores." href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir</a>
+</header>
+
+<main id="inicio">
+<section class="port">
+  <div class="dice">
+    <h1>Lo que sientes, hecho ramo.</h1>
+    <p>Florería en el centro de Durango. Ramos, canastas, floreros y flores para tu evento.</p>
+    <div class="acc"><a class="boton" data-wa="Hola, quiero pedir flores." href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir por WhatsApp</a><a class="boton claro" href="#tarjeta">Escribir mi tarjeta</a></div>
+  </div>
+  <picture style="display:contents"><source media="(max-width:820px)" srcset="assets/ramo-900.webp" width="900" height="900"><img class="ramo" src="assets/ramo.webp" width="1600" height="1600" fetchpriority="high" alt="Una mano ofrece un ramo de rosas rojas y rosas con gypsophila, envuelto en papel café"></picture>
+</section>
+
+<section class="repisa" id="ramos">
+  <div class="tit"><div><h2>Ramos para regalar</h2><p>Todos salieron de la florería. ¿Te gustó uno? Pídelo y pregunta qué flores hay para tu fecha.</p></div>
+  <div class="flechas"><button type="button" data-ir="-1" aria-label="Ver ramos anteriores" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-ir="1" aria-label="Ver más ramos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <ul class="fila" tabindex="0" aria-label="Ramos de la florería">
+    <li class="g"><img src="assets/rosas-lila.webp" width="1100" height="1467" loading="lazy" alt="Ramo de rosas rosas y lilas con eucalipto en papel rosa y morado"><p>Rosas rosas y lilas con eucalipto</p><a class="pide" data-pide="el ramo de rosas rosas y lilas con eucalipto" href="https://wa.me/526182177430">Pedir uno así</a></li>
+    <li><img src="assets/gerberas.webp" width="900" height="1125" loading="lazy" alt="Ramo grande de gerberas amarillas, naranjas, rojas y rosas"><p>Gerberas de todos colores</p><a class="pide" data-pide="el ramo de gerberas de colores" href="https://wa.me/526182177430">Pedir uno así</a></li>
+    <li><img src="assets/margaritas.webp" width="1100" height="1467" loading="lazy" alt="Ramo de margaritas y gerberas rosas en papel kraft con moño rosa"><p>Margaritas y gerberas en papel kraft</p><a class="pide" data-pide="el ramo de margaritas y gerberas en papel kraft" href="https://wa.me/526182177430">Pedir uno así</a></li>
+    <li class="g"><img src="assets/ramo-grande.webp" width="1200" height="1200" loading="lazy" alt="Ramo muy grande de gerberas, lirios y crisantemos en papel rosa"><p>Ramo grande de gerberas, lirios y crisantemos</p><a class="pide" data-pide="el ramo grande de gerberas, lirios y crisantemos" href="https://wa.me/526182177430">Pedir uno así</a></li>
+    <li><img src="assets/rosas-eucalipto.webp" width="1000" height="1250" loading="lazy" alt="Ramo de rosas rojas con eucalipto en papel blanco y dorado"><p>Rosas rojas con eucalipto</p><a class="pide" data-pide="el ramo de rosas rojas con eucalipto" href="https://wa.me/526182177430">Pedir uno así</a></li>
+    <li><img src="assets/rosas-hojas.webp" width="1000" height="1177" loading="lazy" alt="Ramo de rosas rojas con hojas verdes y una tarjeta"><p>Rosas rojas con follaje y tarjeta</p><a class="pide" data-pide="el ramo de rosas rojas con follaje y tarjeta" href="https://wa.me/526182177430">Pedir uno así</a></li>
+  </ul>
+</section>
+
+<section class="rojo"><div class="rosas">
+  <div class="cine"><video src="assets/rosas.mp4" poster="assets/rosas.jpg" muted loop playsinline preload="none" width="720" height="1280" aria-label="Video de un ramo grande de rosas blancas, rosas y coral"></video><button class="pausa" type="button">Pausar</button></div>
+  <div class="txt"><h2>Rosas. Muchas rosas.</h2><p>Cuando un ramo normal se queda corto. Dinos cuántas quieres y de qué color.</p><a class="boton claro" data-wa="Hola, quiero un ramo grande de rosas. Me gustaría de este color y con este número de rosas: " href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir mis rosas</a></div>
+  <div class="par"><img src="assets/rosas-muchas.webp" width="1240" height="1377" loading="lazy" alt="Ramo enorme de rosas rojas en papel blanco frente a la fachada verde"><img src="assets/rosas-mono.webp" width="1040" height="1156" loading="lazy" alt="Ramo redondo de rosas rojas con moño de listón rosa"></div>
+</div></section>
+
+<section class="oscuro canastas" id="canastas">
+  <div class="foto" id="cfoto"><img class="on" src="assets/canasta-lirios.webp" width="1400" height="1750" loading="lazy" alt="Canasta con lirios blancos, claveles rosas y un moño de listón"><img src="assets/canasta-alta.webp" width="1400" height="1750" loading="lazy" alt="Canasta alta de mimbre con flores de muchos colores"><img src="assets/canasta-crisantemos.webp" width="1400" height="1750" loading="lazy" alt="Canasta con crisantemos lilas, rosas blancas y lirios"><img src="assets/base-girasoles.webp" width="1400" height="1750" loading="lazy" alt="Arreglo en base blanca con girasoles, lirios y claveles"></div>
+  <div class="lado"><h2>Canastas y bases</h2><p>Con asa, con moño o en base. Toca un nombre para ver la foto.</p>
+    <div class="lista" id="clista"><button type="button" aria-pressed="true">Lirios y claveles con moño</button><button type="button" aria-pressed="false">Canasta alta de muchos colores</button><button type="button" aria-pressed="false">Crisantemos lilas y rosas blancas</button><button type="button" aria-pressed="false">Base blanca con girasoles</button></div>
+    <div><a class="boton" id="cpide" data-pide="la canasta de lirios y claveles con moño" href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir esta</a></div></div>
+</section>
+
+<section class="cerca"><img src="assets/flores-cerca.webp" width="2400" height="1500" loading="lazy" alt="Margaritas, gerberas y crisantemos rosas y blancos vistos de cerca"><blockquote>Creemos que cada detalle tiene una forma especial de expresar sentimientos.<footer>Florería Anturios</footer></blockquote></section>
+
+<section class="tarj" id="tarjeta">
+  <div>
+    <h2>Escribe tu tarjeta</h2>
+    <p class="intro">Elige las flores, escribe el mensaje y mira cómo queda. Al final se manda todo junto por WhatsApp.</p>
+    <fieldset><legend>¿Qué flores te gustan?</legend><div class="minis" id="minis"></div></fieldset>
+    <fieldset><legend>¿Para qué ocasión?</legend><div class="chips" id="chips"></div></fieldset>
+    <div class="campos"><div class="campo"><label for="para">Para</label><input id="para" maxlength="28" autocomplete="off" placeholder="Su nombre"></div><div class="campo"><label for="de">De parte de</label><input id="de" maxlength="28" autocomplete="off" placeholder="Tu nombre"></div></div>
+    <div class="campo"><label for="msg">Mensaje</label><textarea id="msg" maxlength="160" rows="3" aria-describedby="cuenta"></textarea><p class="cuenta" id="cuenta"></p></div>
+    <a class="boton manda" id="manda" href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Mandar mi pedido</a>
+    <p class="nota">Se abre WhatsApp con tu pedido ya escrito. Lo revisas y tú lo envías. La florería te confirma flores, precio y entrega.</p>
+  </div>
+  <div class="vista"><img class="flor" id="flor" src="assets/rosas-dos-tonos.webp" width="1100" height="1375" loading="lazy" alt=""><div class="papel" aria-live="off"><img src="assets/logo-color.webp" width="663" height="543" loading="lazy" alt=""><div class="tinta-mano" id="mano"><span class="p"></span><span class="m"></span><span class="d"></span></div></div></div>
+</section>
+
+<section class="flor-s">
+  <h2>En florero, listo para la mesa</h2>
+  <div class="mesa">
+    <figure><img src="assets/florero-rojo.webp" width="1000" height="1334" loading="lazy" alt="Florero oscuro con rosas rojas y blancas y listón"><figcaption>Rosas rojas y blancas</figcaption></figure>
+    <figure><img src="assets/florero-colores.webp" width="1000" height="1334" loading="lazy" alt="Florero turquesa con gerberas blancas, rosas y claveles"><figcaption>Gerberas, rosas y claveles</figcaption></figure>
+    <div class="cine"><video src="assets/tulipanes.mp4" poster="assets/tulipanes.jpg" muted loop playsinline preload="none" width="720" height="1280" aria-label="Video de un arreglo de tulipanes, rosas y lirios rojos en florero de vidrio"></video><button class="pausa" type="button">Pausar</button></div>
+    <figure><img src="assets/florero-lirios.webp" width="1200" height="1600" loading="lazy" alt="Florero con lirios, hortensia y claveles y un moño durazno"><figcaption>Lirios, hortensia y claveles</figcaption></figure>
+  </div>
+</section>
+
+<section class="novia" id="eventos">
+  <img src="assets/novia-cerca.webp" width="1300" height="1625" loading="lazy" alt="Ramo de novia blanco con rosas y lisianthus">
+  <div><h2>El ramo de la novia</h2><p>Blanco, con follaje y flores sueltas. Manda una foto del vestido o de la idea que traes y platícalo con la florería.</p><a class="boton tinta" data-wa="Hola, busco un ramo de novia. La fecha de la boda es: " href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Preguntar por mi ramo</a><img src="assets/novia.webp" width="1100" height="1467" loading="lazy" alt="El mismo ramo de novia sostenido frente a la puerta de la florería"></div>
+</section>
+
+<section class="oscuro even">
+  <div class="cab2"><h2>Flores para la mesa y el lugar</h2><div><p>Centros de mesa altos y telas con flores para la entrada o el altar.</p><p style="margin-top:1.2rem"><a class="boton claro" data-wa="Hola, quiero flores para un evento. Fecha, lugar y número de mesas: " href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Contar mi evento</a></p></div></div>
+  <div class="r">
+    <figure><img src="assets/mesa-arbol.webp" width="1200" height="1200" loading="lazy" alt="Mesa al aire libre con un centro de flores naranjas y amarillas"><figcaption>Centro alto en tonos naranjas</figcaption></figure>
+    <figure><img src="assets/arco.webp" width="1200" height="1200" loading="lazy" alt="Marco con telas blancas y flores a los lados"><figcaption>Marco con telas y flores</figcaption></figure>
+    <figure><img src="assets/mesa-larga.webp" width="1200" height="1200" loading="lazy" alt="Mesas montadas con centros de flores y camino de tela"><figcaption>Las mesas ya montadas</figcaption></figure>
+  </div>
+</section>
+
+<section class="glob">
+  <figure><img src="assets/graduacion.webp" width="960" height="1200" loading="lazy" alt="Ramo con lirio rosa y globo de oso con birrete"><figcaption>Para una graduación</figcaption></figure>
+  <div class="txt"><h2>Con globo o con oso</h2><p>Los ramos también pueden ir con un globo o un peluche entre las flores.</p><a class="boton tinta" data-wa="Hola, quiero un ramo con globo o peluche. Es para: " href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir el mío</a></div>
+  <figure><img src="assets/oso.webp" width="1200" height="1333" loading="lazy" alt="Ramo de rosas rojas con un oso de peluche café"><figcaption>Rosas rojas con oso</figcaption></figure>
+</section>
+
+<section class="opin">
+  <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Opiniones</h2>
+  <blockquote><p class="gran">“Sus ramos son hermosos, aún así por pequeños que los pidas se ven increíbles.”</p><cite>Ramses Delgado</cite></blockquote>
+  <div class="dos"><blockquote><p>“Muy hermoso el ramo y muy buena la atención y la comunicación ni se diga, muy amables.”</p><cite>Susie Badillo</cite></blockquote><blockquote><p>“La mejor atención y servicio!! Hermosos arreglos florales me encantan!!”</p><cite>Alma Sanchéz</cite></blockquote></div>
+  <p class="dato">Opiniones de Google, donde la florería tiene 4.8 de 5 con 32 opiniones (diciembre de 2026).</p>
+</section>
+
+<section class="visita" id="visita">
+  <img src="assets/fachada.webp" width="1080" height="1334" loading="lazy" alt="Fachada verde de Florería Anturios con un ramo de tulipanes rosas al frente">
+  <div><h2>Busca la fachada verde</h2>
+    <p class="dir">C. Negrete 304, Zona Centro<br>34000 Durango, Dgo.</p>
+    <p class="abre" id="abre" hidden><i></i><span></span></p>
+    <table><tbody id="hor"><tr data-d="1,2,3,4,5,6"><td>Lunes a sábado</td><td>9 a.m. a 8 p.m.</td></tr><tr data-d="0"><td>Domingo</td><td>11 a.m. a 3 p.m.</td></tr></tbody></table>
+    <p>En días festivos, confirma antes de ir.</p>
+    <p style="margin:1.6rem 0 0" class="acc"><a class="boton tinta" href="https://www.google.com/maps/search/?api=1&amp;query=Florer%C3%ADa+Anturios+Negrete+304+Durango" target="_blank" rel="noopener">Cómo llegar</a><a class="boton" data-wa="Hola, quiero pedir flores a domicilio. La dirección es: " href="https://wa.me/526182177430"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir a domicilio</a></p>
+    <ul class="tel"><li>WhatsApp <a data-wa="Hola, quiero pedir flores." href="https://wa.me/526182177430">618 217 7430</a></li><li>Teléfono <a href="tel:+526188141411">618 814 1411</a></li><li>Correo <a href="mailto:floreriaanturios.durango@gmail.com" style="overflow-wrap:anywhere">floreriaanturios.durango@gmail.com</a></li></ul>
+  </div>
+</section>
+</main>
+
+<footer class="pie"><img src="assets/logo-claro.webp" width="663" height="543" loading="lazy" alt="Florería Anturios, transformando sentimientos"><a href="https://www.instagram.com/anturiosfloreriaa/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/FloreriaAnturioss" target="_blank" rel="noopener">Facebook</a><p>Florería Anturios, Durango</p></footer>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],T='https://wa.me/526182177430?text=',quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const liga=(a,t)=>{a.href=T+encodeURIComponent(t);a.target='_blank';a.rel='noopener'};
+const pide=a=>liga(a,`Hola, vi en su página ${a.dataset.pide} y quiero pedir algo así. ¿Qué flores tienen y qué precio tiene? Lo necesito para el día: `);
+$$('[data-wa]').forEach(a=>liga(a,a.dataset.wa));$$('[data-pide]').forEach(pide);
+/* menú */
+const mb=$('.menu'),nv=$('#nav');const cierra=()=>{nv.classList.remove('on');mb.setAttribute('aria-expanded','false');mb.textContent='Menú'};
+mb.onclick=()=>{const o=nv.classList.toggle('on');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Cerrar':'Menú'};
+nv.onclick=e=>{if(e.target.closest('a'))cierra()};addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('on')){cierra();mb.focus()}});
+/* repisa */
+const f=$('.fila'),[ant,sig]=$$('.flechas button');const est=()=>{ant.disabled=f.scrollLeft<8;sig.disabled=f.scrollLeft>f.scrollWidth-f.clientWidth-8};
+f.addEventListener('scroll',est,{passive:true});addEventListener('resize',est);est();
+[ant,sig].forEach(b=>b.onclick=()=>f.scrollBy({left:b.dataset.ir*f.clientWidth*.7,behavior:quieto?'auto':'smooth'}));
+/* canastas */
+const cb=$$('#clista button'),ci=$$('#cfoto img'),cn=['la canasta de lirios y claveles con moño','la canasta alta de muchos colores','la canasta de crisantemos lilas y rosas blancas','la base blanca con girasoles'];
+const ver=n=>{cb.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));ci.forEach((m,i)=>{m.classList.toggle('on',i===n);m.setAttribute('aria-hidden',i!==n)});$('#cpide').dataset.pide=cn[n];pide($('#cpide'))};
+cb.forEach((b,i)=>b.onclick=()=>ver(i));ver(0);
+/* videos */
+const io=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:s})=>{if(s&&!v.dataset.alto)v.play().catch(()=>{});else v.pause()}),{threshold:.25});
+$$('.cine').forEach(c=>{const v=c.querySelector('video'),b=c.querySelector('button');if(quieto)v.dataset.alto=1;
+ const n=()=>b.textContent=v.paused?'Reproducir':'Pausar';v.addEventListener('play',n);v.addEventListener('pause',n);n();
+ b.onclick=()=>{if(v.paused){delete v.dataset.alto;v.play()}else{v.dataset.alto=1;v.pause()}};io.observe(v)});
+/* tarjeta */
+const FL=[['rosas-dos-tonos','Ramo de rosas rojas y rosas'],['rosas-lila','Ramo de rosas rosas y lilas'],['gerberas','Ramo de gerberas de colores'],['canasta-lirios','Canasta de lirios y claveles'],['florero-colores','Florero de gerberas y rosas'],['rosas-muchas','Ramo grande de rosas rojas']];
+const OC=[['Cumpleaños','¡Feliz cumpleaños! Que hoy te rodee gente que te quiere tanto como yo.'],['Aniversario','Otro año juntos y te volvería a escoger. Feliz aniversario.'],['Para mamá','Gracias por todo lo que haces, hasta por lo que no te digo. Te quiero, mamá.'],['Gracias','Gracias por estar cuando más lo necesité. No se me olvida.'],['Perdón','Me equivoqué y lo siento. Ojalá me dejes decírtelo en persona.'],['Ánimo','No estás en esto sin compañía. Aquí me tienes para lo que haga falta.']];
+let fl=0,oc=0,propio=false;const P=$('#para'),De=$('#de'),M=$('#msg'),mano=$('#mano'),fo=$('#flor');
+const pinta=()=>{const m=M.value.trim();mano.children[0].textContent=P.value.trim()?P.value.trim()+':':'Para ti:';mano.children[1].textContent=m||'Aquí va tu mensaje.';mano.children[2].textContent=De.value.trim();mano.classList.toggle('largo',m.length>95);
+ $('#cuenta').textContent=`${M.value.length} de 160 letras`;
+ liga($('#manda'),`Hola, quiero pedir: ${FL[fl][1]} (lo vi en su página).\nOcasión: ${OC[oc][0]}\n\nTarjeta\nPara: ${P.value.trim()||'(por definir)'}\nMensaje: ${m||'(sin mensaje)'}\nDe parte de: ${De.value.trim()||'(sin nombre)'}\n\n¿Qué precio tiene? Lo necesito para el día: `)};
+const anima=()=>{if(quieto)return;mano.classList.remove('escribe');void mano.offsetWidth;mano.classList.add('escribe')};
+FL.forEach(([s,n],i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',n);b.setAttribute('aria-pressed',!i);b.innerHTML=`<img src="assets/${s}.webp" alt="" loading="lazy">`;b.onclick=()=>{fl=i;[...$('#minis').children].forEach((x,j)=>x.setAttribute('aria-pressed',i===j));fo.src=`assets/${s}.webp`;fo.alt=n;pinta()};$('#minis').append(b)});fo.alt=FL[0][1];
+OC.forEach(([n,t],i)=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed',!i);b.onclick=()=>{oc=i;[...$('#chips').children].forEach((x,j)=>x.setAttribute('aria-pressed',i===j));if(!propio||!M.value.trim()){M.value=t;propio=false;anima()}pinta()};$('#chips').append(b)});
+M.value=OC[0][1];M.oninput=()=>{propio=true;pinta()};P.oninput=De.oninput=pinta;pinta();
+/* horario, hora de Durango */
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Monterrey',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour+p.minute/60,[a,c]=d?[9,20]:[11,15],ab=h>=a&&h<c,e=$('#abre');
+$$('#hor tr').forEach(r=>r.classList.toggle('hoy',r.dataset.d.split(',').includes(''+d)));
+e.hidden=false;e.classList.toggle('no',!ab);e.lastChild.textContent=ab?`Abierto ahora, cierra a las ${d?'8':'3'} p.m.`:h<a?`Cerrado, hoy abre a las ${a} a.m.`:`Cerrado, mañana abre a las ${d===6?11:9} a.m.`;
+})();
+</script>
+</body>
+</html>
